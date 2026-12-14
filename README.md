@@ -18,11 +18,11 @@
 ![javascript](https://github.com/Bakhtiyar05/Bakhtiyar05/assets/70347989/b218da53-1865-4e5b-86c5-e8a1174431d4)
 ![react](https://github.com/Bakhtiyar05/Bakhtiyar05/assets/70347989/0a26a104-b279-4486-826c-e9f71f7093a6)
 
-> Network Troubleshooting (Network)
-> Windows 10/11
-> Printer and Scanner Troubleshooting
-> Remote Support
-> System Maintenance: Restarting Computers, Installing/Uninstalling Software, and Updating Drivers
+> Network Troubleshooting (Network) <br>
+> Windows 10/11 <br>
+> Printer and Scanner Troubleshooting <br>
+> Remote Support <br>
+> System Maintenance: Restarting Computers, Installing/Uninstalling Software, and Updating Drivers <br>
 > Windows Operating System: File Management, Task Manager, Control Panel, and System Settings Usage
 
 
