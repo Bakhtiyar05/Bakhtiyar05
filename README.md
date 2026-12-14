@@ -19,6 +19,11 @@
 ![react](https://github.com/Bakhtiyar05/Bakhtiyar05/assets/70347989/0a26a104-b279-4486-826c-e9f71f7093a6)
 
 > Network Troubleshooting (Network)
+> Windows 10/11
+> Printer and Scanner Troubleshooting
+> Remote Support
+> System Maintenance: Restarting Computers, Installing/Uninstalling Software, and Updating Drivers
+> Windows Operating System: File Management, Task Manager, Control Panel, and System Settings Usage
 
 
 ## 🛠️ **Tools**
