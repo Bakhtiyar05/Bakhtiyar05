@@ -117,6 +117,11 @@
   > Oct 2026
   > The Legacy
 
++ bimexagro.com
+  > FRONT-END
+  > 2026
+  > Front-end development of the website.
+
 
 ## **You can follow me on social networks**
 
