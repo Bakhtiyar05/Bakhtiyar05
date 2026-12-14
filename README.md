@@ -1,8 +1,8 @@
 # Hi 👋
 > [!NOTE]
 > ***I am Bakhtiyar IT Support Specialist; Front-end Developer*** <br>
-***📧 bakhtiyarbli04@gmail.com***
-> Bakı, Azərbaycan
+***📧 bakhtiyarbli04@gmail.com*** <br>
+> Baku, Azerbaijan
 
 > As a Front-End Developer, I design and code UI/UX interfaces using Figma, focusing on creating user-friendly, modern, and functional web solutions. Additionally, I have experience working in ICT Support at events, where I was responsible for troubleshooting technical issues, setting up equipment, and managing IT systems. I have strong teamwork skills and the ability to solve problems independently to achieve optimal results. I continuously follow the latest technological advancements, enhancing my knowledge and skills to develop more effective solutions. I am open to new challenges and eager to participate in dynamic projects.
 
