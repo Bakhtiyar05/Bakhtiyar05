@@ -40,36 +40,76 @@
 
 ## **My work experience**
 
-+ TechLab
-  > Front-end developer
++ techlab-ssh.com
+  > Front-end developer & IT SUPPORT SPECIALIST
+  > Jan 2021 – Present
   > Designing websites with Figma and Adobe Xd. Building the front-end portion of websites the part users see and interact with
 
-+ Shukh - https://shukh.az/
-  > Front-end
-  > Designing websites with Figma.
-  > Building the front-end portion of websites the part users see and interact with
++ shukh.az
+  > UI/UX design with Figma and Front-end development of the website.
+  > 2022
   
-+ LimonDental - https://limondental.az/
++ limondental.az
   > Front-end ( React.jsx )
-  > Designing and building a website from scratch with Figma and React.js
+  > 2022
+  > UI/UX design with Figma and Front-end development of the website with React.jsx.
   
-+ Volta - https://voltamotor.az/ or https://volta.az/
++ Volta.az or voltamotor.az
   > Front-end ( React.jsx )
-  > Designing and building a website from scratch with Figma and React.js
+  > 2023
+  > UI/UX design with Figma and Front-end development of the website with React.jsx.
 
-+ Villaoho - [https://villaoho.az](https://villaoho.com/)
-  > Front-end ( React.jsx )
-  > Designing and building a website from scratch with Figma and React.js
++ villaoho.com
+  > FRONT-END (REACT.JSX)
+  > 2024
+  > UI/UX design with Figma and Front-end development of the website with React.jsx.
 
-+ Formula 1  September 2024
++ IT SUPPORT SPECIALIST - FORMULA 1
+  > Sep 2024
+  > Eurodesign Company
   > IT Support Specialist
 
-+ COP29  September - November 2024
-  > ICT Support
++ ICT SUPPORT - COP29
+  > Sep 2024 – Nov 2024
+  > Kronos Company - ICT Support and IT Consulting
 
-+ Officemart - **** - NOT FINISHED YET
++ officemart.az
   > Front-end
-  > Designing and building a website from scratch with Figma.
+  > 2024
+  > UI/UX design with Figma and Front-end development of the website.
+
++ IT SUPPORT SPECIALIST - FORMULA 1
+  > Sep 2025
+  > Eurodesign Company
+  > IT Support Specialist
+
++ AV (VP) - WORLD TELECOMMUNICATION DEVELOPMENT CONFERENCE 2025
+  > Nov 2025
+  > Avit Solutions Company - Cyber Point
+
++ bimextech.com
+  > UI/UX & FRONT-END
+  > 2025
+  > UI/UX design with Figma and Front-end development of the website.
+
++ panacea.az
+  > UI/UX & FRONT-END
+  > 2025
+  > UI/UX design with Figma and Front-end development of the website.
+
++ IT SUPPORT SPECIALIST - FORMULA 1
+  > Sep 2026
+  > Eurodesign Company
+  > IT Support Specialist
+
++ INFORMATION TECHNOLOGY SUPPORT SPECIALIST - FIFA U-15 WORLD CUP AND FESTIVAL AZERBAIJAN 2026
+  > Oct 2026
+  > The Legacy
+
++ INFORMATION TECHNOLOGY SUPPORT SPECIALIST - GUIDE (Global Union for Intercultural Dialogue)
+  > Oct 2026
+  > The Legacy
+
 
 ## **You can follow me on social networks**
 
