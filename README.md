@@ -7,7 +7,7 @@
 > As a Front-End Developer, I design and code UI/UX interfaces using Figma, focusing on creating user-friendly, modern, and functional web solutions. Additionally, I have experience working in ICT Support at events, where I was responsible for troubleshooting technical issues, setting up equipment, and managing IT systems. I have strong teamwork skills and the ability to solve problems independently to achieve optimal results. I continuously follow the latest technological advancements, enhancing my knowledge and skills to develop more effective solutions. I am open to new challenges and eager to participate in dynamic projects.
 
 
- ## 🛠️ **Web development technologies**
+ ## 🛠️ **Web development technologies & Skills**
 
 ![html-5](https://github.com/Bakhtiyar05/Bakhtiyar05/assets/70347989/47aac347-d010-4e00-995d-b9a51f2319af)
 ![css-3](https://github.com/Bakhtiyar05/Bakhtiyar05/assets/70347989/621586a7-840a-42d2-ac29-083c7eb659be)
@@ -17,6 +17,8 @@
 ![sass](https://github.com/Bakhtiyar05/Bakhtiyar05/assets/70347989/51e9d8e3-4f66-4dd2-beb7-6db106feb220)
 ![javascript](https://github.com/Bakhtiyar05/Bakhtiyar05/assets/70347989/b218da53-1865-4e5b-86c5-e8a1174431d4)
 ![react](https://github.com/Bakhtiyar05/Bakhtiyar05/assets/70347989/0a26a104-b279-4486-826c-e9f71f7093a6)
+
+> Network Troubleshooting (Network)
 
 
 ## 🛠️ **Tools**
